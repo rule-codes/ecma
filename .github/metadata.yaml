@@ -1,6 +1,0 @@
-description: "Shared root namespace for Ecma specifications."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: ECMA
-class: standard
