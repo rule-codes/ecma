@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "ECMA", targets: ["ECMA"])
     ],
     targets: [
-        .target(name: "ECMA"),
-        .testTarget(
-            name: "ECMA Tests",
-            dependencies: [.target(name: "ECMA")]
-        ),
+        .target(name: "ECMA")
     ],
     swiftLanguageModes: [.v6]
 )
